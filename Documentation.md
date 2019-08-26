@@ -8,5 +8,5 @@ And some more text
 
 This is a list
 
-- [ ] Other stuff
+- [x ] Other stuff
 - [ ] Some stuff
